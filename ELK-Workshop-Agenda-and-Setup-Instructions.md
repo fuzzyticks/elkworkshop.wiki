@@ -126,5 +126,3 @@ curl -H 'Content-Type: application/x-ndjson' -XPOST 'localhost:9200/shakespeare/
 curl -H 'Content-Type: application/x-ndjson' -XPOST 'localhost:9200/_bulk?pretty' --data-binary @logs.jsonl
 
 ```
-
-![ELK stack](https://cdn-images-1.medium.com/max/1600/1*MQgFKnVjD0epbElQfxiF8Q.png)
