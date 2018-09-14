@@ -34,3 +34,43 @@ Quick Steps to start with -:
 
 # Step4 -: Create Dashboard and Add Visualize and searches there.
 ![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-Dashboard-1.png)![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-Dashboard-2.png)![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-Dashboard-3.png)
+
+***
+
+**Kibana practice questions**
+
+```_________________________________________
+/ This might be of little fun here, I can \
+| choose who can be my owner by looking   |
+\ at there bank account balance over time /
+ -----------------------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
+```
+
+```
+Q. Create Visualize folks having balance greater then 30000
+Q. Create Visualize on logstash* indexes, where referrer is twitter
+Q. Add search from bank and shakespeare in one dashboard.
+Q. Visualize in table, count number of times following words appear in "respect", "death", "love", "that", "the"
+```
+
+```
+_________________________________________
+/ You lazy/crazy cow, You mean to say you \
+| would like to be eaten by the one you   |
+\ choose                                  /
+ -----------------------------------------
+   \
+    \
+        .--.
+       |o_o |
+       |:_/ |
+      //   \ \
+     (|     | )
+    /'\_   _/`\
+    \___)=(___/
+```
