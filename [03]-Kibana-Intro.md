@@ -17,3 +17,11 @@ Quick Steps to start with -:
 
 
 **Step1 -: Add Index to Kibana**
+![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-AddIndex-1.png)![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-AddIndex-2.png)![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-AddIndex-3.png)
+
+**Step2 -: Let's Discover**
+
+
+**Step3 -: Let's Visualize**
+
+Step4 -: Create Dashboard and Add Visualize and searches there.
