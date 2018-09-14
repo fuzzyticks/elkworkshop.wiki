@@ -90,8 +90,7 @@ In GET you will get JSON in return, in POST provide some JSON.
   <tr>
     <td>Define table / document type</td>
     <td><br>use linkedin;<br>Create table employee id INT(5) Auto_Increment, name VARCHAR(20), ...</td>
-    <td>
-```PUT /linkedin  
+    <td>```PUT /linkedin  
 {  
     "mappings": {  
         "employee": {  
@@ -109,30 +108,7 @@ In GET you will get JSON in return, in POST provide some JSON.
             }  
         }  
     }  
-}```  
-
-GET linkedin/_mapping/   
-
-**another example**  
-```PUT msft  
-{  
-  "mappings": {  
-    "employee": {  
-      "properties": {  
-        "name": { "type": "text" },  
-        "add": { "type": "keyword" },  
-        "email": { "type": "keyword" }  
-      }  
-    },  
-    "department": {  
-      "properties": {  
-        "name": { "type": "text"},  
-        "type": { "type": "text"},  
-        "head": { "type": "text"}  
-      }  
-    }  
-  }  
-}  ```
+}```
   </td>
   </tr>
   <tr>
