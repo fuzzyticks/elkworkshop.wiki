@@ -1,7 +1,6 @@
 **Add index → Discover, Save as search → Visualize, choose widgets → Create dashboard, Add searches and Visualized widgets**
 
-Kibana is a window into the Elastic Stack. 
-It enables visual exploration and real-time analysis of your data in Elasticsearch.
+_Kibana is a window into the Elastic Stack. It enables visual exploration and real-time analysis of your data in Elasticsearch._
 
 Quick Steps to start with -:
 * Search and add index names.
@@ -15,13 +14,23 @@ Quick Steps to start with -:
 * Find what queries are being hit from kibana.
 * Time range.
 
+***
 
-**Step1 -: Add Index to Kibana**
+
+# Step1 -: Add Index to Kibana
 ![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-AddIndex-1.png)![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-AddIndex-2.png)![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-AddIndex-3.png)
 
-**Step2 -: Let's Discover**
+***
 
+# Step2 -: Let's Discover
+![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-Discover-1.png)![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-Discover-2.png)![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-Discover-3.png)
 
-**Step3 -: Let's Visualize**
+***
 
-Step4 -: Create Dashboard and Add Visualize and searches there.
+# Step3 -: Let's Visualize
+![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-Visualize-1.png)![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-Visualize-2.png)![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-Visualize-3.png)
+
+***
+
+# Step4 -: Create Dashboard and Add Visualize and searches there.
+![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-Dashboard-1.png)![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-Dashboard-2.png)![](https://raw.githubusercontent.com/fuzzyticks/elkworkshop/master/Kibana-Dashboard-3.png)
