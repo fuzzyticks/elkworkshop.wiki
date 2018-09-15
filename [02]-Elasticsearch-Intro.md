@@ -40,7 +40,8 @@ But Elasticsearch is much more than just Lucene, basically much more than "just"
 * Distributed real-time document store, every field is indexed and searchable.
 * Distributed search, real-time analytics, scalable, fault-tolerant etc.
 * Automatic sharding, re-balancing shards, etc.
-* JSON for serialization (Query, results). Bit difficult to read/write compare to SQL. But Dev Tools in Kibana can help.
+* JSON for serialization (Query, results). Bit difficult to read/write compare to SQL.  
+  (Dev Tools in Kibana can help.)
 * Docs can be indexed directly (with mapping or without mapping).
 * It version all changes. Insert, update, delete etc. Very well explained at https://www.elastic.co/blog/elasticsearch-versioning-support Etc etc....
 
@@ -61,7 +62,8 @@ Understanding Elastic, A MySQL way (somewhat)
 
 Note-: Both MySQL and Elastic have completely different use cases and purposes, comparing these for live environments is a bad analogy and will led to incorrect assumptions.
 
-Mapping types will be completely removed in Elasticsearch 7.0.0. [ https://www.elastic.co/guide/en/elasticsearch/reference/5.6/removal-of-types.html ]
+Mapping types will be completely removed in Elasticsearch 7.0.0. 
+[ https://www.elastic.co/guide/en/elasticsearch/reference/5.6/removal-of-types.html ]
 
 We are using MySQL analogy only for learning purpose.
 
@@ -172,9 +174,10 @@ POST /linkedin/employee/3
   "dob" : "3333/11/11 11:11:11"
 }
 
-//Re-inserting same record for same id, will result in error in MySQL,<br> 
-//but Elastic maintains version for inset for same id.
 ```
+
+Re-inserting same record for same id, will result in error in MySQL,  
+but Elastic maintains version for inset for same id.
    </td>
   </tr>
   <tr>
@@ -223,8 +226,9 @@ POST linkedin/employee/1/_update
  
 GET linkedin/employee/1
 
-//https://www.elastic.co/guide/en/elasticsearch/reference/5.6/docs-update-by-query.html
 ```
+https://www.elastic.co/guide/en/elasticsearch/reference/5.6/docs-update-by-query.html  
+
   </td>
   </tr>
   <tr>
@@ -235,7 +239,7 @@ Delete from linkedin where id=1
     <td>
 
 ```
-// Direct delete document based on id number
+Direct delete document based on id number
 
 DELETE /linkedin/employee/1
  
@@ -276,8 +280,9 @@ POST bank/_delete_by_query
   }
 }
 
-//https://www.elastic.co/guide/en/elasticsearch/reference/5.6/docs-delete-by-query.html
 ```
+https://www.elastic.co/guide/en/elasticsearch/reference/5.6/docs-delete-by-query.html  
+
   </td>
   </tr>
   <tr>
@@ -307,11 +312,12 @@ POST bank/_search
   }
 }
 
-//Why chosen gender.keyword and not gender .... ? analysed and not_analysed
-//In Detail -: https://www.elastic.co/blog/strings-are-dead-long-live-strings
-//More about Aggregation -: 
-//https://www.elastic.co/guide/en/elasticsearch/reference/5.6/search-aggregations.html
 ```
+Why chosen gender.keyword and not gender .... ? analysed and not_analysed  
+In Detail -: https://www.elastic.co/blog/strings-are-dead-long-live-strings  
+More about Aggregation -:  
+https://www.elastic.co/guide/en/elasticsearch/reference/5.6/search-aggregations.html  
+
    </td>
   </tr>
   <tr>
@@ -341,9 +347,10 @@ POST bank/_search
   }
 }
 
-//Why chosen gender.keyword and not gender .... ? analysed and not_analysed
-//In Detail -: https://www.elastic.co/blog/strings-are-dead-long-live-strings
 ```
+Why chosen gender.keyword and not gender .... ? analysed and not_analysed  
+Detail -: https://www.elastic.co/blog/strings-are-dead-long-live-strings
+
    </td>
   </tr>
   <tr>
@@ -351,7 +358,7 @@ POST bank/_search
     <td colspan=2>
 
 ```
-// Mappings will be completely removed by Elasticsearch 7
+Mappings will be completely removed by Elasticsearch 7
 PUT _template/default
 {
   "order": 0,
@@ -514,9 +521,6 @@ GET bank/_search
     }
   }
 }
- 
-//https://www.elastic.co/guide/en/elasticsearch/reference/5.6/query-filter-context.htm
-//https://www.elastic.co/guide/en/elasticsearch/reference/5.6/query-dsl-range-query.html
 
 GET /linkedin/_stats
 
@@ -533,6 +537,10 @@ GET linkedin/employee/_search
 }
 
 ```
+
+https://www.elastic.co/guide/en/elasticsearch/reference/5.6/query-filter-context.htm  
+https://www.elastic.co/guide/en/elasticsearch/reference/5.6/query-dsl-range-query.html
+
  </td>
  </tr>
 </table><br>
